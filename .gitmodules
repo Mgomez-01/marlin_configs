@@ -1,3 +1,4 @@
 [submodule "tft-firmware"]
 	path = tft-firmware
 	url = git@github.com:bigtreetech/BIGTREETECH-TouchScreenFirmware.git
+	shallow = true
