@@ -1,4 +1,5 @@
 [submodule "tft-firmware"]
 	path = tft-firmware
-	url = git@github.com:bigtreetech/BIGTREETECH-TouchScreenFirmware.git
+	url = git@github.com:Mgomez-01/tft-firmware.git
 	shallow = true
+	branch = border-ui
