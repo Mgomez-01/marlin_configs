@@ -172,3 +172,5 @@ tags
 .aider*
 !.aiderignore
 .env
+
+tft-custom/TFT35/**
